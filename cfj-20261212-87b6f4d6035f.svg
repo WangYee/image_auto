@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="964" height="406" viewBox="-12 -12 964 406" role="img" aria-labelledby="title desc" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+  <title id="title">CFJ 飞翼博士课题技术路线</title>
+  <desc id="desc">半模测力识别耦合特性，分支研究多轴任务对舵效的需求和稀疏压力对当前舵效的估计，最后按需调节射流并复测。</desc>
+  <rect x="-12" y="-12" width="964" height="406" rx="14" fill="#fff"/>
+  <g fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#4a8b77" d="M261 173 C300 173 284 81 332 81 M322 75 L332 81 L322 87 M601 81 C642 81 630 173 672 173 M662 167 L672 173 L662 179"/>
+    <path stroke="#627cb5" d="M261 209 C300 209 284 301 332 301 M322 295 L332 301 L322 307 M601 301 C642 301 630 209 672 209 M662 203 L672 209 L662 215"/>
+  </g>
+  <g transform="translate(0 110)">
+    <rect width="260" height="162" rx="16" fill="#eef6f9" stroke="#548898" stroke-width="1.8"/>
+    <circle cx="34" cy="34" r="15.5" fill="#28586b"/>
+    <text x="34" y="40" fill="white" font-size="17" font-weight="bold" text-anchor="middle">1</text>
+    <text x="62" y="42" fill="#28586b" font-size="23" font-weight="bold">气动耦合</text>
+    <path d="M21 63H239" stroke="#548898" stroke-opacity=".38" stroke-width="1.2"/>
+    <text x="22" y="96" fill="#405365" font-size="17">半模测力与舵偏复测</text>
+    <text x="22" y="134" fill="#172e46" font-size="19" font-weight="bold">哪些工况可以恢复舵效？</text>
+  </g>
+  <g transform="translate(340 0)">
+    <rect width="260" height="162" rx="16" fill="#eaf7f1" stroke="#4a8b77" stroke-width="1.8"/>
+    <circle cx="34" cy="34" r="15.5" fill="#246654"/>
+    <text x="34" y="40" fill="white" font-size="17" font-weight="bold" text-anchor="middle">2</text>
+    <text x="62" y="42" fill="#246654" font-size="23" font-weight="bold">多轴操纵</text>
+    <path d="M21 63H239" stroke="#4a8b77" stroke-opacity=".38" stroke-width="1.2"/>
+    <text x="22" y="96" fill="#405365" font-size="17">双向扰动与机械补偿</text>
+    <text x="22" y="134" fill="#172e46" font-size="19" font-weight="bold">任务需要多大舵效？</text>
+  </g>
+  <g transform="translate(340 220)">
+    <rect width="260" height="162" rx="16" fill="#f0f4fc" stroke="#627cb5" stroke-width="1.8"/>
+    <circle cx="34" cy="34" r="15.5" fill="#35588d"/>
+    <text x="34" y="40" fill="white" font-size="17" font-weight="bold" text-anchor="middle">3</text>
+    <text x="62" y="42" fill="#35588d" font-size="23" font-weight="bold">舵效感知</text>
+    <path d="M21 63H239" stroke="#627cb5" stroke-opacity=".38" stroke-width="1.2"/>
+    <text x="22" y="96" fill="#405365" font-size="17">稀疏压力与测力标定</text>
+    <text x="22" y="134" fill="#172e46" font-size="19" font-weight="bold">当前还剩多少舵效？</text>
+  </g>
+  <g transform="translate(680 110)">
+    <rect width="260" height="162" rx="16" fill="#fff3e9" stroke="#be7950" stroke-width="1.8"/>
+    <circle cx="34" cy="34" r="15.5" fill="#974d28"/>
+    <text x="34" y="40" fill="white" font-size="17" font-weight="bold" text-anchor="middle">4</text>
+    <text x="62" y="42" fill="#974d28" font-size="23" font-weight="bold">主动恢复</text>
+    <path d="M21 63H239" stroke="#be7950" stroke-opacity=".38" stroke-width="1.2"/>
+    <text x="22" y="96" fill="#405365" font-size="17">按需调节射流并复测</text>
+    <text x="22" y="134" fill="#172e46" font-size="19" font-weight="bold">能否补足所需力矩？</text>
+  </g>
+</svg>
